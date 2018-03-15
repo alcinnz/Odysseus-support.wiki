@@ -1,3 +1,3 @@
-Odysseus has tasks for all sorts, from [Vala/web developers](https://github.com/alcinnz/Odysseus/), [librarians](https://github.com/alcinnz/Odysseus-recommendations), [multilinguals](https://www.transifex.com/none-483/odysseus/dashboard/), generally [helpful people](https://github.com/alcinnz/Odysseus-support/), and more! For help, please [edit this page](Get-Involved!/_edit) to ask your question.
+Odysseus has tasks for all sorts, from [Vala/web developers](https://github.com/alcinnz/Odysseus/), [librarians](https://github.com/alcinnz/Odysseus-recommendations), [multilinguals](https://www.transifex.com/none-483/odysseus/dashboard/), generally [helpful people](https://github.com/alcinnz/Odysseus-support/), and more! For help getting started, please [edit this page](Get-Involved!/_edit) to ask your question.
 
 ---
